@@ -61,9 +61,9 @@ If the value is invalid, it defaults to `none`. Default: `level`
 ## Other
 - `discover_with_item` - The item you need in order to open a waystone and mark it as discovered. Default: `none`
 - `take_amount_from_discover_item` - The amount of "discover item" you need in order to mark a waystone as discovered. Default: `0`
-- `consume_infinite_knowledge_scroll_on_use` - Whether to consume the `Scroll of Infinite Knowledge` on use. Default: `false`
-- `consume_local_void_on_use` - Whether to consume the `Local Void` on use. Default: `true`
-- `free_local_void_teleport` - Whether or not the player should pay the teleportation cost when teleporting using the `Local Void`. Default: `true` (free teleportation - no cost)
+- `consume_infinite_knowledge_scroll_on_use` - Whether to consume the [Scroll of Infinite Knowledge](https://github.com/LordDeatHunter/FabricWaystones/wiki/Items#scroll-of-infinite-knowledge) on use. Default: `false`
+- `consume_local_void_on_use` - Whether to consume the [Local Void](https://github.com/LordDeatHunter/FabricWaystones/wiki/Items#local-void) on use. Default: `true`
+- `free_local_void_teleport` - Whether or not the player should pay the teleportation cost when teleporting using the [Local Void](https://github.com/LordDeatHunter/FabricWaystones/wiki/Items#local-void). Default: `true` (free teleportation - no cost)
 - `store_waystone_data_on_sneak_break` - Whether the waystone data should be stored inside the dropped item when mining the waystone while crouching. Default: `true`
 - `can_owners_redeem_payments` - When teleporting, the cost item is stored inside the waystone. By default, only OPs can redeem the items. This toggles whether or not the waystone owners should be able to redeem these items. Default: `false`
 - `waystone_block_hardness` - The hardness level of the block. Higher value = slower mining time. Default: `4.0`
