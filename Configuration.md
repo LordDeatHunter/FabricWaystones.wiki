@@ -1,6 +1,4 @@
-# Configurating the mod
-
-The default config:
+## The default config:
 ```json
 {
   "worldgen": {
