@@ -66,10 +66,10 @@ If the value is invalid, it defaults to `none`. Default: `level`
 - Option to add a "cooldown" that gets added to the player on teleporting to a waystone. Eg. if `cooldown_ticks_when_hurt` is set to `200` (200 ticks, or 10 seconds), after a player gets hit, they would have to wait 10 seconds before teleporting to a waystone. These cooldowns can also be applied on teleportation. By default, this option is turned off (set to 0 ticks)
 
 ## Structure Pool Pieces
-The entries in `add_waystone_structure_piece` are in the form of `structure_pool: waystone_structure`.
-For example, adding the Desert Village Waystone structure as a "house" option for a desert village:
-`"minecraft:village/desert/houses": "desert_village_waystone"`
-`minecraft:village/desert/houses` is the identifier of the structure pool where we want to add the `desert_village_waystone` piece.
+The entries in `add_waystone_structure_piece` are in the form of `structure_pool: waystone_structure`.\
+For example, adding the Desert Village Waystone structure as a "house" option for a desert village:\
+`"minecraft:village/desert/houses": "desert_village_waystone"`\
+`minecraft:village/desert/houses` is the identifier of the structure pool where we want to add the `desert_village_waystone` piece.\
 With this, when Minecraft generates a desert village, when placing a house structure, it would also have a Waystone structure (Desert Waystone structure in this case) as a choice (depending on the Worldgen config).\
 [Full list of Minecraft structure pools](https://minecraft.fandom.com/wiki/Village/Structure)\
 [Full list of Fabric Waystones structures](https://github.com/LordDeatHunter/FabricWaystones/wiki/Structures/)
