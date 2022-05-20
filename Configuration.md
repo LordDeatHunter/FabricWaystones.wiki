@@ -70,8 +70,8 @@ The entries in `add_waystone_structure_piece` are in the form of `structure_pool
 For example, adding the Desert Village Waystone structure as a "house" option for a desert village:
 `"minecraft:village/desert/houses": "desert_village_waystone"`
 `minecraft:village/desert/houses` is the identifier of the structure pool where we want to add the `desert_village_waystone` piece.
-With this, when Minecraft generates a desert village, when placing a house structure, it would also have a Waystone structure (Desert Waystone structure in this case) as a choice (depending on the Worldgen config).
-[Full list of Minecraft structure pools](https://minecraft.fandom.com/wiki/Village/Structure)
+With this, when Minecraft generates a desert village, when placing a house structure, it would also have a Waystone structure (Desert Waystone structure in this case) as a choice (depending on the Worldgen config).\
+[Full list of Minecraft structure pools](https://minecraft.fandom.com/wiki/Village/Structure)\
 [Full list of Fabric Waystones structures](https://github.com/LordDeatHunter/FabricWaystones/wiki/Structures/)
 
 ## Other
