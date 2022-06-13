@@ -1,3 +1,5 @@
+# Configuration
+The config file can be found in `{Your Minecraft install directory}/config/fwaystones/config.json`
 ## The default config
 ```json
 {
