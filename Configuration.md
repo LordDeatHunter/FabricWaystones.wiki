@@ -34,6 +34,9 @@ The config file can be found in `{Your Minecraft install directory}/config/fways
     "cooldown_ticks_from_void_totem": 0,
     "cooldown_ticks_from_waystone": 0
   },
+  "disable_teleportation_from_dimensions": [],
+  "disable_teleportation_to_dimensions": [],
+  "ignore_dimension_blacklists_if_same_dimension": true,
   "add_waystone_structure_piece": {
     "minecraft:village/desert/houses": "desert_village_waystone",
     "minecraft:village/savanna/houses": "village_waystone",
@@ -65,6 +68,11 @@ If the value is invalid, it defaults to `none`. Default: `level`
 
 ## Teleportation Cooldown
 - Option to add a "cooldown" that gets added to the player on teleporting to a waystone. Eg. if `cooldown_ticks_when_hurt` is set to `200` (200 ticks, or 10 seconds), after a player gets hit, they would have to wait 10 seconds before teleporting to a waystone. These cooldowns can also be applied on teleportation. By default, this option is turned off (set to 0 ticks)
+
+## Dimension Blacklists
+- `disable_teleportation_from_dimensions` - Takes in a list of dimensions. The player will not be able to teleport to other Waystones while in any of those dimensions. There are no blacklisted dimensions by default.
+- `disable_teleportation_to_dimensions` - Takes in a list of dimensions. The player will not be able to teleport to Waystones found in those dimensions. There are no blacklisted dimensions by default.
+- `ignore_dimension_blacklists_if_same_dimension` - When enabled, the dimension blacklist will be ignored if the destination Waystone is in the same dimension as the player.
 
 ## Structure Pool Pieces
 The entries in `add_waystone_structure_piece` are in the form of `structure_pool: waystone_structure`.\
