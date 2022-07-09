@@ -7,3 +7,4 @@ Contents:
 - [Commands](https://github.com/LordDeatHunter/FabricWaystones/wiki/Commands)
 - [Configuration](https://github.com/LordDeatHunter/FabricWaystones/wiki/Configuration)
 - [Structures](https://github.com/LordDeatHunter/FabricWaystones/wiki/Structures)
+- [Manual Waystone Removal/Editing](https://github.com/LordDeatHunter/FabricWaystones/wiki/Manual_Editing)
