@@ -3,7 +3,6 @@
 - `/fwaystones delete` 🞱 - Deletes all the Waystones in the world the player is currently in.
 - `/fwaystones forget_all` - Forget all currently known Waystones
 - `/fwaystones forget_all (playername)` 🞱 - Forgets all currently known Waystones for player (playername).
-Note: Commands marked with 🞱 require [permission level](https://minecraft.fandom.com/wiki/Permission_level) 1.
 
-
-Note: (for versions before 3.0.0, the command starts with `/waystones` instead)
+Commands marked with 🞱 require [permission level](https://minecraft.fandom.com/wiki/Permission_level) 1.\
+For older versions (before 3.0.0), the command starts with `/waystones` instead
