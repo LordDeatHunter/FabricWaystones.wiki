@@ -8,6 +8,7 @@ To open the file, you need some sort of [NBT editor](#nbt-editors).
 The `fw_waystones.dat` data contains:
 - `global_waystones` - a list of all the global Waystones
 - `fwaystones` - a list of all discoverable Waystones
+
 The Waystone object contains the following entries:
 - `color` - the color of the Waystone. Currently only used for waypoint color with [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap)
 - `name` - the displayed name of the Waystone.
