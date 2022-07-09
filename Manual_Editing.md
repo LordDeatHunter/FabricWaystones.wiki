@@ -1,3 +1,4 @@
+## Waystone Data Storage Location
 To find the Waystones-related data, open the folder of the world which you want to edit:\
 `{World Folder}/data/fw_waystones.dat`\
 All of the different dimensions are stored in that file, so if you have different folders for different dimensions, you only need the main (overworld) save folder.\
