@@ -1,4 +1,5 @@
-The config file can be found in `{Your Minecraft install directory}/config/fwaystones/config.json`
+The config file can be found in `{Your Minecraft install directory}/config/fwaystones/config.json`\
+After editing the config, you can reload the settings ingame with the reload [command](https://github.com/LordDeatHunter/FabricWaystones/wiki/Commands).
 ## The default config
 ```json
 {
