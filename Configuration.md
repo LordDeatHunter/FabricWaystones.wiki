@@ -79,6 +79,16 @@ If the value is invalid, it defaults to `NONE`. Default: `LEVEL`
 - `disable_teleportation_to_dimensions` - Takes in a list of dimensions. The player will not be able to teleport to Waystones found in those dimensions. There are no blacklisted dimensions by default.
 - `ignore_dimension_blacklists_if_same_dimension` - When enabled, the dimension blacklist will be ignored if the destination Waystone is in the same dimension as the player.
 
+Example usage (with all the Minecraft dimensions keys, for easier reference):
+
+```json
+"disable_teleportation_to_dimensions": [
+    "minecraft:overworld",
+    "minecraft:the_end",
+    "minecraft:the_nether"
+]
+```
+
 ## Structure Pool Pieces
 The entries in `add_waystone_structure_piece` are in the form of `structure_pool: waystone_structure`.\
 For example, adding the Desert Village Waystone structure as a "house" option for a desert village:\
