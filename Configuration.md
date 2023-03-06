@@ -7,6 +7,7 @@ After editing the config, you can reload the settings ingame with the reload [co
 {
     "worldgen": {
         "generate_in_villages": true,
+        "unbreakable_generated_waystones": false,
         "min_per_village": 1,
         "max_per_village": 1,
         "village_waystone_weight": 2
@@ -52,7 +53,8 @@ After editing the config, you can reload the settings ingame with the reload [co
 ```
 
 ## Worldgen
-`generate_in_villages` - For enabling/disabling waystone structures from generating in villages. If disabled, the other 3 options are ignored. Default: `true` (enabled)
+- `generate_in_villages` - For enabling/disabling waystone structures from generating in villages. If disabled, the other 3 options are ignored. Default: `true` (enabled)
+- `unbreakable_generated_waystones` - Whether the generated Waystones should be unbreakable or not.
 - `min_per_village` - The minimum amount of waystones to generate per village. Default: `1`
 - `max_per_village` - The maximum amount of waystones to generate per village. Default: `1`
 - `village_waystone_weight` - The structure weight of the village waystone. Only used if both `min_per_village` and `max_per_village` are set to a number less than 0. Default: `2`
