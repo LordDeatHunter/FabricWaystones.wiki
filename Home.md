@@ -4,7 +4,7 @@ Fabric Waystones is a mod that adds a new way of transport between discovered Wa
 
 Contents:
 - [Items](https://github.com/LordDeatHunter/FabricWaystones/wiki/Items)
-- [Waystone Variants](https://github.com/LordDeatHunter/FabricWaystones/wiki/Waystone-Types)
+- [Waystone Variants](https://github.com/LordDeatHunter/FabricWaystones/wiki/Waystone-Variants)
 - [Commands](https://github.com/LordDeatHunter/FabricWaystones/wiki/Commands)
 - [Configuration](https://github.com/LordDeatHunter/FabricWaystones/wiki/Configuration)
 - [Structures](https://github.com/LordDeatHunter/FabricWaystones/wiki/Structures)
