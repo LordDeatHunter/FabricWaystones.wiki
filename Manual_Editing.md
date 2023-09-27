@@ -21,6 +21,9 @@ The Waystone object contains the following entries:
 Modifying the in-world data of a Waystone (position, dimension and hash) can make "shadow Waystones". Players that have these Waystones discovered cannot teleport to them, and they cannot be removed other than editing the file.\
 "Shadow Waystones" can also occur when a dimension is deleted, so the only way to get rid of any Waystones that existed in that dimension is by removing them from the save.
 
+## Discovered Waystones
+Additionally, each player.dat (inside the playerdata folder) file has data on what Waystones they have discovered. Editing player's discovered Waystones can be done in similar ways as the fw_waystones.dat file.
+
 ## NBT Editors
 A list of some NBT Editors:
 - [NBT Studio](https://github.com/tryashtar/nbt-studio)
