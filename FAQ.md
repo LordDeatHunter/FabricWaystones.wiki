@@ -12,10 +12,10 @@ As of now, no, but it is a planned feature.
 ### Why do (discovered) Waystones keep disappearing from my list?
 ### Why do I get waystone duplicates
 These are bugs that a lot of people have reported, but I've been unable to reproduce them thus far. If you have any specific details on reproducing, please check these opened issues and post a comment if they're related:
-- [#111](https://github.com/LordDeatHunter/FabricWaystones/issues/111)
-- [#162](https://github.com/LordDeatHunter/FabricWaystones/issues/162)
-- [#224](https://github.com/LordDeatHunter/FabricWaystones/issues/224)
-- [#145](https://github.com/LordDeatHunter/FabricWaystones/issues/145)
+- [#111 - New waystone placed far away removed all entries from fw_waystones.dat](https://github.com/LordDeatHunter/FabricWaystones/issues/111)
+- [#145 - Duplicate waystones that can't be forgotten](https://github.com/LordDeatHunter/FabricWaystones/issues/145)
+- [#162 - Waystones resetting on restart](https://github.com/LordDeatHunter/FabricWaystones/issues/162)
+- [#224 - Activated Waystones vanish off the list](https://github.com/LordDeatHunter/FabricWaystones/issues/224)
 
 ## Multiplayer-specific issues
 ### Waystones disappear when placed / Items not doing anything (in multiplayer)
