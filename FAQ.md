@@ -2,6 +2,21 @@
 There's a [WIP Architectury port](https://github.com/LordDeatHunter/FabricWaystones/pull/202) that works on both Forge & Fabric, but there are a lot of missing features and/or.\
 For now, you can try [Sinytra Connector](https://www.curseforge.com/minecraft/mc-mods/sinytra-connector) (just keep in mind that it is still in Beta).
 
+### How do I transfer my pets/mounts
+Unfortunately, due to limitations from Minecraft itself, this is not a feature/improvement that could be added easily.\
+This is a planned feature for the future, and there is an [open issue](https://github.com/LordDeatHunter/FabricWaystones/issues/168) tracking this.
+
+### Can I favorite/bookmark/move my Waystone list?
+As of now, no, but it is a planned feature.
+
+### Why do (discovered) Waystones keep disappearing from my list?
+### Why do I get waystone duplicates
+These are bugs that a lot of people have reported, but I've been unable to reproduce them thus far. If you have any specific details on reproducing, please check these opened issues and post a comment if they're related:
+- [#111](https://github.com/LordDeatHunter/FabricWaystones/issues/111)
+- [#162](https://github.com/LordDeatHunter/FabricWaystones/issues/162)
+- [#224](https://github.com/LordDeatHunter/FabricWaystones/issues/224)
+- [#145](https://github.com/LordDeatHunter/FabricWaystones/issues/145)
+
 ## Multiplayer-specific issues
 ### Waystones disappear when placed / Items not doing anything (in multiplayer)
 Most likely, the server you're on does not have Fabric Waystones installed.
