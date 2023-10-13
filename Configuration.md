@@ -91,6 +91,14 @@ Example usage (with all the Minecraft dimensions keys, for easier reference):
 ]
 ```
 
+This config also allows a wildcard to cover all dimensions from a single namespace (from version 3.2.0). Eg. disabling teleportation from any of the [Ad Astra](https://github.com/terrarium-earth/Ad-Astra) dimensions:
+```json
+"disable_teleportation_from_dimensions": [
+    "ad_astra:*"
+]
+```
+
+
 ## Structure Pool Pieces
 The entries in `add_waystone_structure_piece` are in the form of `structure_pool: waystone_structure`.\
 For example, adding the Desert Village Waystone structure as a "house" option for a desert village:\
