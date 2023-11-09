@@ -6,6 +6,9 @@ For now, you can try [Sinytra Connector](https://www.curseforge.com/minecraft/mc
 Unfortunately, due to limitations from Minecraft itself, this is not a feature/improvement that could be added easily.\
 This is a planned feature for the future, and there is an [open issue](https://github.com/LordDeatHunter/FabricWaystones/issues/168) tracking this.
 
+### How do I remove/change a recipe?
+You can do so using Vanilla Minecraft's built in [Data packs](https://minecraft.wiki/w/Data_pack), or with a mod that does similar things, such as [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) or [KubeJS](https://kubejs.com/).
+
 ### Can I favorite/bookmark/move my Waystone list?
 As of now, no, but it is a planned feature.
 
